@@ -48,6 +48,10 @@ Diarization error rate (DER) adds missed, false-alarm and confused speaker time 
 
 Of 4,696 reference tokens, 3,051 matched a decoded word in the edit alignment. On those matches the mono system assigned 2,816 correct speakers, 202 incorrect speakers and left 33 unassigned. Across the two meetings the median absolute word-start error was 90 ms in each, with 90th percentiles of 240 and 220 ms. These timing and word-attribution numbers exclude lexical errors. The full WER and DER include missed speech.
 
+## Meeting adaptation
+
+A 49,152-parameter update to Whisper Tiny was trained on two separate English meetings and tested on 316 held-out clips across three languages. The original model remains the default. On clean English meeting clips its word error rate was 37.78%, compared with 41.50% for the adapter. The experimental weights, training instructions and clean/noisy results are available in the [adaptation study](docs/adaptation.md).
+
 ## Sources
 
 The [AMI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/download/) from the AMI Consortium provides the audio and manual annotations v1.6.2 under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This implementation windows the recordings and normalizes and merges participant word labels for scoring. The repository distributes aggregate metrics. The preparation command downloads the licensed inputs from their publishers and verifies their SHA-256 digests.

@@ -5,3 +5,5 @@ __pycache__/
 data/
 runs/
 *.partial
+build/
+dist/

@@ -1,0 +1,173 @@
+{
+  "split": "adaptation comparison",
+  "groups": {
+    "train_participants": 8,
+    "evaluation_participants": 8,
+    "shared_participants": 0
+  },
+  "selected_keys_sha256": "c8543ec0ca08f8fd2f8f8a29ce5d757bf5f26e7d5b0b9aefecf1fdee39d945bc",
+  "conditions": {
+    "base": {
+      "en/clean": {
+        "reference_words": 5145,
+        "substitutions": 684,
+        "deletions": 1017,
+        "insertions": 243,
+        "correct": 3444,
+        "clips": 188,
+        "audio_seconds": 2249.664,
+        "wer": 0.37784256559766766
+      },
+      "en/noise10": {
+        "reference_words": 5145,
+        "substitutions": 1923,
+        "deletions": 1671,
+        "insertions": 781,
+        "correct": 1551,
+        "clips": 188,
+        "audio_seconds": 2249.664,
+        "wer": 0.8503401360544217
+      },
+      "fr/clean": {
+        "reference_words": 1477,
+        "substitutions": 561,
+        "deletions": 27,
+        "insertions": 311,
+        "correct": 889,
+        "clips": 64,
+        "audio_seconds": 634.14,
+        "wer": 0.6086662153012864
+      },
+      "fr/noise10": {
+        "reference_words": 1477,
+        "substitutions": 980,
+        "deletions": 28,
+        "insertions": 850,
+        "correct": 469,
+        "clips": 64,
+        "audio_seconds": 634.14,
+        "wer": 1.2579553148273528
+      },
+      "es/clean": {
+        "reference_words": 1633,
+        "substitutions": 290,
+        "deletions": 28,
+        "insertions": 179,
+        "correct": 1315,
+        "clips": 64,
+        "audio_seconds": 783.9599999999999,
+        "wer": 0.30434782608695654
+      },
+      "es/noise10": {
+        "reference_words": 1633,
+        "substitutions": 535,
+        "deletions": 50,
+        "insertions": 231,
+        "correct": 1048,
+        "clips": 64,
+        "audio_seconds": 783.9599999999999,
+        "wer": 0.49969381506429883
+      }
+    },
+    "adapted": {
+      "en/clean": {
+        "reference_words": 5145,
+        "substitutions": 840,
+        "deletions": 615,
+        "insertions": 680,
+        "correct": 3690,
+        "clips": 188,
+        "audio_seconds": 2249.664,
+        "wer": 0.41496598639455784
+      },
+      "en/noise10": {
+        "reference_words": 5145,
+        "substitutions": 2277,
+        "deletions": 1153,
+        "insertions": 2580,
+        "correct": 1715,
+        "clips": 188,
+        "audio_seconds": 2249.664,
+        "wer": 1.1681243926141884
+      },
+      "fr/clean": {
+        "reference_words": 1477,
+        "substitutions": 553,
+        "deletions": 22,
+        "insertions": 243,
+        "correct": 902,
+        "clips": 64,
+        "audio_seconds": 634.14,
+        "wer": 0.5538253215978335
+      },
+      "fr/noise10": {
+        "reference_words": 1477,
+        "substitutions": 950,
+        "deletions": 88,
+        "insertions": 1019,
+        "correct": 439,
+        "clips": 64,
+        "audio_seconds": 634.14,
+        "wer": 1.3926878808395395
+      },
+      "es/clean": {
+        "reference_words": 1633,
+        "substitutions": 294,
+        "deletions": 28,
+        "insertions": 153,
+        "correct": 1311,
+        "clips": 64,
+        "audio_seconds": 783.9599999999999,
+        "wer": 0.2908756889161053
+      },
+      "es/noise10": {
+        "reference_words": 1633,
+        "substitutions": 547,
+        "deletions": 30,
+        "insertions": 272,
+        "correct": 1056,
+        "clips": 64,
+        "audio_seconds": 783.9599999999999,
+        "wer": 0.5199020208205756
+      }
+    }
+  },
+  "recommendation": "base",
+  "adapter_sha256": "575ebd8eee5325e4a234247f42ae076881f19344fe0464670d264f04ff856358",
+  "training": {
+    "epochs": 3,
+    "batch_size": 4,
+    "seed": 824,
+    "lr": 0.0003,
+    "rank": 8,
+    "alpha": 16,
+    "trainable_parameters": 49152,
+    "original_parameters": 37760640,
+    "examples": 129,
+    "sampled_audio_seconds": 1548.0,
+    "optimizer_steps": 99,
+    "mean_batch_loss": [
+      1.75187666127176,
+      1.5175950129826863,
+      1.362117057496851
+    ],
+    "device": "cuda",
+    "participant_split": {
+      "train_participants": 8,
+      "evaluation_participants": 8,
+      "shared_participants": 0
+    },
+    "wall_seconds": 3.8239959,
+    "peak_cuda_allocated_bytes": 518468608
+  },
+  "comparison_runtime_seconds": {
+    "base": 160.92082000000005,
+    "adapted": 180.84792850000008
+  },
+  "independent_audit": {
+    "paired_clip_conditions": 632,
+    "independently_scored_groups": 12,
+    "identical_runtime_assets": 4,
+    "unchanged_training_examples": 129
+  }
+}

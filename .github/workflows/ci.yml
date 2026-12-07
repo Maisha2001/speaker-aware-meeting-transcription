@@ -13,3 +13,14 @@ jobs:
       - run: python -m pip install '.[test]'
       - run: python -m pytest -q
       - run: meeting-transcript --help
+  adapter:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cpu
+      - run: python -m pip install '.[test,adapt]'
+      - run: python -m pytest -q tests/test_adapter_checkpoint.py tests/test_adaptation.py
+      - run: meeting-adapt --help
