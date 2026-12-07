@@ -1,0 +1,45 @@
+{
+  "model": "Systran/faster-whisper-tiny",
+  "revision": "d90ca5fe260221311c53c58e660288d3deb8d356",
+  "split": "development",
+  "device": "CPU int8 / 4 threads",
+  "load_seconds": 0.23352450000038516,
+  "meetings": {
+    "ES2002a": {
+      "reference_words": 2633,
+      "substitutions": 352,
+      "deletions": 589,
+      "insertions": 148,
+      "correct": 1692,
+      "wer": 0.41359665780478544,
+      "duration_seconds": 1272.64,
+      "window_count": 54,
+      "runtime_seconds": 24.591804000000593,
+      "real_time_factor": 0.019323456751320554,
+      "first_word_seconds": 0.50224100000014,
+      "language": "en"
+    },
+    "ES2003a": {
+      "reference_words": 2063,
+      "substitutions": 327,
+      "deletions": 377,
+      "insertions": 42,
+      "correct": 1359,
+      "wer": 0.3616093068347067,
+      "duration_seconds": 1139.765375,
+      "window_count": 48,
+      "runtime_seconds": 17.00478810000004,
+      "real_time_factor": 0.014919551403287754,
+      "first_word_seconds": 0.3854210999998031,
+      "language": "en"
+    }
+  },
+  "total": {
+    "reference_words": 4696,
+    "substitutions": 679,
+    "deletions": 966,
+    "insertions": 190,
+    "correct": 3051,
+    "wer": 0.3907580919931857
+  }
+}

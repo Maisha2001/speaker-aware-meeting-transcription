@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meeting-transcript"
+version = "0.1.0"
+description = "Local transcription and evaluation on licensed meeting audio"
+requires-python = ">=3.11,<3.14"
+dependencies = ["faster-whisper==1.2.1", "ctranslate2==4.9.2", "numpy==2.2.6", "jiwer==4.0.0"]
+
+[project.optional-dependencies]
+test = ["pytest==8.4.2"]
+
+[project.scripts]
+meeting-transcript = "meeting_transcript.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
