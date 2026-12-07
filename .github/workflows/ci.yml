@@ -10,9 +10,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install '.[test]'
+      - run: python -m pip install '.[test,service]'
       - run: python -m pytest -q
       - run: meeting-transcript --help
+      - run: meeting-service --help
   adapter:
     runs-on: ubuntu-latest
     steps:

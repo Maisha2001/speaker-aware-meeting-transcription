@@ -15,7 +15,10 @@ test = ["pytest==8.4.2"]
 
 adapt = ["torch==2.11.0", "transformers==4.57.1", "huggingface-hub==0.36.0", "safetensors==0.6.2", "pyarrow==20.0.0", "soundfile==0.13.1"]
 
+service = ["fastapi==0.121.3", "uvicorn==0.38.0", "websockets==15.0.1", "filelock==3.20.0", "httpx==0.28.1"]
+
 [project.scripts]
+meeting-service = "meeting_transcript.service:main"
 meeting-adapt = "meeting_transcript.adaptation:main"
 meeting-transcript = "meeting_transcript.cli:main"
 meeting-speakers = "meeting_transcript.speaker_cli:main"

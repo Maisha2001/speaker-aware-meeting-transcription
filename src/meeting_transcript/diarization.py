@@ -35,11 +35,13 @@ def merge(turns):
     return sorted(turn for group in groups.values() for turn in group)
 
 
-def speech_regions(path):
+def speech_regions(path, *, check=None):
     turns = []
     options = VadOptions(threshold=0.5, min_speech_duration_ms=100, min_silence_duration_ms=200,
                          speech_pad_ms=40)
     for w in windows(path):
+        if check is not None:
+            check()
         for speech in get_speech_timestamps(w.samples, options, sampling_rate=RATE):
             lo = max(w.start, w.offset + speech["start"] / RATE)
             hi = min(w.stop, w.offset + speech["end"] / RATE)
@@ -75,11 +77,11 @@ class SpeakerEncoder:
         return vector / norm
 
 
-def mono_turns(path, encoder, speakers):
+def mono_turns(path, encoder, speakers, *, check=None):
     if speakers < 1:
         raise ValueError("Expected a positive speaker count")
     cores, vectors = [], []
-    regions = speech_regions(path)
+    regions = speech_regions(path) if check is None else speech_regions(path, check=check)
     with wave.open(str(path), "rb") as stream:
         for region in regions:
             left, right = round(region.start * RATE), round(region.end * RATE)

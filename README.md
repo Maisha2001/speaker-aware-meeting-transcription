@@ -52,6 +52,10 @@ Of 4,696 reference tokens, 3,051 matched a decoded word in the edit alignment. O
 
 A 49,152-parameter update to Whisper Tiny was trained on two separate English meetings and tested on 316 held-out clips across three languages. The original model remains the default. On clean English meeting clips its word error rate was 37.78%, compared with 41.50% for the adapter. The experimental weights, training instructions and clean/noisy results are available in the [adaptation study](docs/adaptation.md).
 
+## Resumable transcription service
+
+Upload a WAV to stream timed segments and search confirmed text while processing continues. On a 21-minute AMI meeting, cancelling and then restarting the server recovered all 2,194 timed words and their speaker labels. The first text arrived in 0.66 seconds. See the [local service guide](docs/service.md) for setup, API examples and recovery measurements.
+
 ## Sources
 
 The [AMI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/download/) from the AMI Consortium provides the audio and manual annotations v1.6.2 under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This implementation windows the recordings and normalizes and merges participant word labels for scoring. The repository distributes aggregate metrics. The preparation command downloads the licensed inputs from their publishers and verifies their SHA-256 digests.
@@ -59,3 +63,5 @@ The [AMI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/download/) from the AMI
 The multilingual [Whisper Tiny conversion](https://huggingface.co/Systran/faster-whisper-tiny/tree/d90ca5fe260221311c53c58e660288d3deb8d356) by SYSTRAN uses OpenAI Whisper weights under MIT. Decoding uses faster-whisper with CPU int8, four threads and greedy decoding. The probability attached to a word is an uncalibrated decoder score.
 
 The [WeSpeaker ResNet34-LM model](https://huggingface.co/Wespeaker/wespeaker-voxceleb-resnet34-LM/tree/f0c48c298fd835726c27956a5d617bad7115627e) by the WeSpeaker team provides VoxCeleb-trained embeddings under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This application runs the original ONNX weights locally with 80-bin mean-centered filterbanks. Speech detection uses the Silero model included in faster-whisper 1.2.1.
+
+Semantic segment search uses the Sentence Transformers [multilingual MiniLM model](https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/e8f8c211226b894fcb81acc59f3b34ba3efd5f42) under Apache 2.0. The service uses the pinned AVX2 quantized ONNX weights, masked mean pooling and normalized cosine similarity.

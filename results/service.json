@@ -1,0 +1,83 @@
+{
+  "recording": "AMI ES2002a Mix-Headset",
+  "platform": "Windows",
+  "cpu_arch": "AMD64",
+  "python": "3.12.13",
+  "audio_sha256": "9c76866990fcc8b84006dc32d273ad99df439090b748ebe72103bb78c3216ee7",
+  "pipeline": "service-v1-d8527668795f20e72ea35b01f3063158c24ec466f884734fc52916502c6346a0",
+  "audio_seconds": 1272.64,
+  "language": "en",
+  "known_speakers": 4,
+  "segments": 180,
+  "words": 2194,
+  "windows": 54,
+  "events": 61,
+  "window_seconds": 24,
+  "final_words_sha256": "ff30bc4f0564b2639a961525f2756446a566260324d5b6447a10ab7701f8b107",
+  "reference_score": {
+    "reference_words": 2633,
+    "substitutions": 352,
+    "deletions": 589,
+    "insertions": 148,
+    "correct": 1692,
+    "wer": 0.41359665780478544
+  },
+  "attempt_start_windows": [
+    0,
+    3,
+    7
+  ],
+  "cancel_cursor": 3,
+  "last_seen_window_before_kill": 6,
+  "startup_seconds": 1.969,
+  "restart_startup_seconds": 2.438,
+  "first_streamed_text_seconds": 0.656,
+  "upload_to_completion_seconds": 43.687,
+  "search_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "queries": [
+    {
+      "mode": "literal",
+      "query": "remote control",
+      "hits": 5,
+      "first_exact_english_phrase_rank": 1,
+      "seconds": 0.0
+    },
+    {
+      "mode": "semantic",
+      "query": "a handheld device for changing television channels",
+      "hits": 5,
+      "first_exact_english_phrase_rank": 1,
+      "seconds": 0.016
+    },
+    {
+      "mode": "semantic",
+      "query": "télécommande de télévision",
+      "hits": 5,
+      "first_exact_english_phrase_rank": 1,
+      "seconds": 0.015
+    },
+    {
+      "mode": "semantic",
+      "query": "mando a distancia para el televisor",
+      "hits": 5,
+      "first_exact_english_phrase_rank": 1,
+      "seconds": 0.0
+    }
+  ],
+  "range_read_verified": true,
+  "recorded_clock": "Windows monotonic clock; sub-tick individual search timings rounded to zero. End-to-end times include upload, cancellation and restart, excluding initial model startup.",
+  "uninterrupted_comparison": {
+    "words_compared": 2194,
+    "differences": 0,
+    "fields": [
+      "text",
+      "start",
+      "end",
+      "probability",
+      "speaker",
+      "candidates",
+      "overlap"
+    ]
+  },
+  "limits": "Single English AMI development recording, four known speakers. Three semantic queries share one topic. No multilingual relevance estimate."
+}
