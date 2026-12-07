@@ -7,13 +7,15 @@ name = "meeting-transcript"
 version = "0.1.0"
 description = "Local transcription and evaluation on licensed meeting audio"
 requires-python = ">=3.11,<3.14"
-dependencies = ["faster-whisper==1.2.1", "ctranslate2==4.9.2", "numpy==2.2.6", "jiwer==4.0.0"]
+dependencies = ["faster-whisper==1.2.1", "ctranslate2==4.9.2", "numpy==2.2.6", "jiwer==4.0.0",
+                "scipy==1.15.3", "onnxruntime==1.32.0", "kaldi-native-fbank==1.22.3"]
 
 [project.optional-dependencies]
 test = ["pytest==8.4.2"]
 
 [project.scripts]
 meeting-transcript = "meeting_transcript.cli:main"
+meeting-speakers = "meeting_transcript.speaker_cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

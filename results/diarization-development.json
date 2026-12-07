@@ -1,0 +1,627 @@
+{
+  "split": "development",
+  "embedding_model": "Wespeaker/wespeaker-voxceleb-resnet34-LM",
+  "revision": "f0c48c298fd835726c27956a5d617bad7115627e",
+  "known_speakers_mono": 4,
+  "embedding_load_seconds": 0.047034700000040175,
+  "meetings": {
+    "ES2002a": {
+      "one_speaker": {
+        "duration_seconds": 1272.64,
+        "runtime_seconds": null,
+        "turns": 375,
+        "words": 2194,
+        "words_with_primary": 2151,
+        "words_with_overlap": 0,
+        "collar_0": {
+          "all": {
+            "reference_speaker_s": 1018.4529999999986,
+            "miss_s": 360.4359999999997,
+            "false_alarm_s": 45.79099999999984,
+            "confusion_s": 266.2129999999997,
+            "scored_wall_s": 1272.64,
+            "der": 0.6602562906682979
+          },
+          "overlap": {
+            "reference_speaker_s": 300.8199999999995,
+            "miss_s": 180.28299999999962,
+            "false_alarm_s": 0.0,
+            "confusion_s": 13.149000000000072,
+            "scored_wall_s": 143.3329999999999,
+            "der": 0.6430157569310552
+          },
+          "other": {
+            "reference_speaker_s": 717.6329999999991,
+            "miss_s": 180.15300000000005,
+            "false_alarm_s": 45.79099999999984,
+            "confusion_s": 253.06399999999962,
+            "scored_wall_s": 1129.3070000000002,
+            "der": 0.6674832400405223
+          }
+        },
+        "collar_0.25": {
+          "all": {
+            "reference_speaker_s": 751.5259999999994,
+            "miss_s": 220.9379999999999,
+            "false_alarm_s": 42.677999999999756,
+            "confusion_s": 228.14900000000006,
+            "scored_wall_s": 1044.0430000000003,
+            "der": 0.6543552718069636
+          },
+          "overlap": {
+            "reference_speaker_s": 142.68499999999997,
+            "miss_s": 82.11999999999992,
+            "false_alarm_s": 0.0,
+            "confusion_s": 7.279000000000124,
+            "scored_wall_s": 69.2930000000001,
+            "der": 0.6265479903283461
+          },
+          "other": {
+            "reference_speaker_s": 608.8409999999994,
+            "miss_s": 138.81799999999998,
+            "false_alarm_s": 42.677999999999756,
+            "confusion_s": 220.86999999999995,
+            "scored_wall_s": 974.7500000000003,
+            "der": 0.6608720503382658
+          }
+        },
+        "word_alignment": {
+          "reference_tokens": 2633,
+          "equal_tokens": 1692,
+          "wrong_primary": 808,
+          "unassigned_primary": 22,
+          "correct_primary": 862,
+          "start_absolute_error": {
+            "median_s": 0.09000000000000341,
+            "p90_s": 0.2400000000000091
+          },
+          "end_absolute_error": {
+            "median_s": 0.09000000000000341,
+            "p90_s": 0.3590000000000155
+          }
+        }
+      },
+      "mono": {
+        "duration_seconds": 1272.64,
+        "runtime_seconds": 26.269787299999734,
+        "turns": 386,
+        "words": 2194,
+        "words_with_primary": 2151,
+        "words_with_overlap": 0,
+        "collar_0": {
+          "all": {
+            "reference_speaker_s": 1018.4529999999986,
+            "miss_s": 360.4359999999997,
+            "false_alarm_s": 45.79099999999984,
+            "confusion_s": 31.407999999999646,
+            "scored_wall_s": 1272.64,
+            "der": 0.4297056417920118
+          },
+          "overlap": {
+            "reference_speaker_s": 300.8199999999995,
+            "miss_s": 180.28299999999962,
+            "false_alarm_s": 0.0,
+            "confusion_s": 3.80100000000013,
+            "scored_wall_s": 143.3329999999999,
+            "der": 0.6119406954324847
+          },
+          "other": {
+            "reference_speaker_s": 717.6329999999991,
+            "miss_s": 180.15300000000005,
+            "false_alarm_s": 45.79099999999984,
+            "confusion_s": 27.606999999999516,
+            "scored_wall_s": 1129.3070000000002,
+            "der": 0.3533156920041299
+          }
+        },
+        "collar_0.25": {
+          "all": {
+            "reference_speaker_s": 751.5259999999994,
+            "miss_s": 220.9379999999999,
+            "false_alarm_s": 42.677999999999756,
+            "confusion_s": 18.766999999999882,
+            "scored_wall_s": 1044.0430000000003,
+            "der": 0.37574614850317856
+          },
+          "overlap": {
+            "reference_speaker_s": 142.68499999999997,
+            "miss_s": 82.11999999999992,
+            "false_alarm_s": 0.0,
+            "confusion_s": 1.4349999999999739,
+            "scored_wall_s": 69.2930000000001,
+            "der": 0.5855906367172437
+          },
+          "other": {
+            "reference_speaker_s": 608.8409999999994,
+            "miss_s": 138.81799999999998,
+            "false_alarm_s": 42.677999999999756,
+            "confusion_s": 17.33199999999991,
+            "scored_wall_s": 974.7500000000003,
+            "der": 0.32656802022202813
+          }
+        },
+        "word_alignment": {
+          "reference_tokens": 2633,
+          "equal_tokens": 1692,
+          "wrong_primary": 99,
+          "unassigned_primary": 22,
+          "correct_primary": 1571,
+          "start_absolute_error": {
+            "median_s": 0.09000000000000341,
+            "p90_s": 0.2400000000000091
+          },
+          "end_absolute_error": {
+            "median_s": 0.09000000000000341,
+            "p90_s": 0.3590000000000155
+          }
+        }
+      },
+      "headsets": {
+        "duration_seconds": 1272.64,
+        "runtime_seconds": 10.160056799999438,
+        "turns": 2159,
+        "words": 2194,
+        "words_with_primary": 1997,
+        "words_with_overlap": 137,
+        "collar_0": {
+          "all": {
+            "reference_speaker_s": 1018.4529999999986,
+            "miss_s": 551.1089999999956,
+            "false_alarm_s": 15.095999999999428,
+            "confusion_s": 0.2209999999999468,
+            "scored_wall_s": 1272.64,
+            "der": 0.5561631219113653
+          },
+          "overlap": {
+            "reference_speaker_s": 300.8199999999995,
+            "miss_s": 202.99099999999888,
+            "false_alarm_s": 0.0,
+            "confusion_s": 0.013000000000033651,
+            "scored_wall_s": 143.3329999999999,
+            "der": 0.6748354497706245
+          },
+          "other": {
+            "reference_speaker_s": 717.6329999999991,
+            "miss_s": 348.11799999999675,
+            "false_alarm_s": 15.095999999999428,
+            "confusion_s": 0.20799999999991314,
+            "scored_wall_s": 1129.3070000000002,
+            "der": 0.5064176257223352
+          }
+        },
+        "collar_0.25": {
+          "all": {
+            "reference_speaker_s": 751.5259999999994,
+            "miss_s": 369.54399999999674,
+            "false_alarm_s": 15.079999999999352,
+            "confusion_s": 0.13999999999987267,
+            "scored_wall_s": 1044.0430000000006,
+            "der": 0.5119769642034957
+          },
+          "overlap": {
+            "reference_speaker_s": 142.68499999999997,
+            "miss_s": 88.86099999999954,
+            "false_alarm_s": 0.0,
+            "confusion_s": 0.0,
+            "scored_wall_s": 69.2930000000001,
+            "der": 0.6227774468234191
+          },
+          "other": {
+            "reference_speaker_s": 608.8409999999994,
+            "miss_s": 280.6829999999972,
+            "false_alarm_s": 15.079999999999352,
+            "confusion_s": 0.13999999999987267,
+            "scored_wall_s": 974.7500000000003,
+            "der": 0.48601030482506385
+          }
+        },
+        "word_alignment": {
+          "reference_tokens": 2633,
+          "equal_tokens": 1692,
+          "wrong_primary": 36,
+          "unassigned_primary": 101,
+          "correct_primary": 1555,
+          "start_absolute_error": {
+            "median_s": 0.09000000000000341,
+            "p90_s": 0.2400000000000091
+          },
+          "end_absolute_error": {
+            "median_s": 0.09000000000000341,
+            "p90_s": 0.3590000000000155
+          }
+        }
+      }
+    },
+    "ES2003a": {
+      "one_speaker": {
+        "duration_seconds": 1139.765375,
+        "runtime_seconds": null,
+        "turns": 276,
+        "words": 1728,
+        "words_with_primary": 1711,
+        "words_with_overlap": 0,
+        "collar_0": {
+          "all": {
+            "reference_speaker_s": 751.5549999999996,
+            "miss_s": 232.55800000000053,
+            "false_alarm_s": 0.587000000000117,
+            "confusion_s": 274.52800000000025,
+            "scored_wall_s": 1139.765375,
+            "der": 0.6754968032945043
+          },
+          "overlap": {
+            "reference_speaker_s": 82.0129999999996,
+            "miss_s": 52.48199999999929,
+            "false_alarm_s": 0.0,
+            "confusion_s": 5.492000000000104,
+            "scored_wall_s": 40.05999999999984,
+            "der": 0.7068879324009569
+          },
+          "other": {
+            "reference_speaker_s": 669.542,
+            "miss_s": 180.07600000000124,
+            "false_alarm_s": 0.587000000000117,
+            "confusion_s": 269.0360000000001,
+            "scored_wall_s": 1099.705375,
+            "der": 0.6716516663629787
+          }
+        },
+        "collar_0.25": {
+          "all": {
+            "reference_speaker_s": 646.9320000000004,
+            "miss_s": 170.02400000000088,
+            "false_alarm_s": 0.0,
+            "confusion_s": 255.61700000000047,
+            "scored_wall_s": 1022.9113750000002,
+            "der": 0.657937773985521
+          },
+          "overlap": {
+            "reference_speaker_s": 37.889000000000145,
+            "miss_s": 23.766000000000094,
+            "false_alarm_s": 0.0,
+            "confusion_s": 2.036000000000172,
+            "scored_wall_s": 18.440000000000065,
+            "der": 0.6809892053102528
+          },
+          "other": {
+            "reference_speaker_s": 609.0430000000001,
+            "miss_s": 146.25800000000078,
+            "false_alarm_s": 0.0,
+            "confusion_s": 253.5810000000003,
+            "scored_wall_s": 1004.4713750000002,
+            "der": 0.6565037279797995
+          }
+        },
+        "word_alignment": {
+          "reference_tokens": 2063,
+          "equal_tokens": 1359,
+          "wrong_primary": 643,
+          "unassigned_primary": 11,
+          "correct_primary": 705,
+          "start_absolute_error": {
+            "median_s": 0.09000000000003183,
+            "p90_s": 0.22000000000002728
+          },
+          "end_absolute_error": {
+            "median_s": 0.09000000000003183,
+            "p90_s": 0.31000000000001365
+          }
+        }
+      },
+      "mono": {
+        "duration_seconds": 1139.765375,
+        "runtime_seconds": 20.10451600000033,
+        "turns": 279,
+        "words": 1728,
+        "words_with_primary": 1711,
+        "words_with_overlap": 0,
+        "collar_0": {
+          "all": {
+            "reference_speaker_s": 751.5549999999996,
+            "miss_s": 232.55800000000053,
+            "false_alarm_s": 0.587000000000117,
+            "confusion_s": 49.63599999999981,
+            "scored_wall_s": 1139.765375,
+            "der": 0.3762612184071699
+          },
+          "overlap": {
+            "reference_speaker_s": 82.0129999999996,
+            "miss_s": 52.48199999999929,
+            "false_alarm_s": 0.0,
+            "confusion_s": 4.125000000000078,
+            "scored_wall_s": 40.05999999999984,
+            "der": 0.6902198431955866
+          },
+          "other": {
+            "reference_speaker_s": 669.542,
+            "miss_s": 180.07600000000124,
+            "false_alarm_s": 0.587000000000117,
+            "confusion_s": 45.51099999999974,
+            "scored_wall_s": 1099.705375,
+            "der": 0.3378040511274888
+          }
+        },
+        "collar_0.25": {
+          "all": {
+            "reference_speaker_s": 646.9320000000004,
+            "miss_s": 170.02400000000088,
+            "false_alarm_s": 0.0,
+            "confusion_s": 40.79500000000004,
+            "scored_wall_s": 1022.9113750000002,
+            "der": 0.3258750533286355
+          },
+          "overlap": {
+            "reference_speaker_s": 37.889000000000145,
+            "miss_s": 23.766000000000094,
+            "false_alarm_s": 0.0,
+            "confusion_s": 1.6440000000000623,
+            "scored_wall_s": 18.440000000000065,
+            "der": 0.6706431945947389
+          },
+          "other": {
+            "reference_speaker_s": 609.0430000000001,
+            "miss_s": 146.25800000000078,
+            "false_alarm_s": 0.0,
+            "confusion_s": 39.150999999999975,
+            "scored_wall_s": 1004.4713750000002,
+            "der": 0.30442678103188237
+          }
+        },
+        "word_alignment": {
+          "reference_tokens": 2063,
+          "equal_tokens": 1359,
+          "wrong_primary": 103,
+          "unassigned_primary": 11,
+          "correct_primary": 1245,
+          "start_absolute_error": {
+            "median_s": 0.09000000000003183,
+            "p90_s": 0.22000000000002728
+          },
+          "end_absolute_error": {
+            "median_s": 0.09000000000003183,
+            "p90_s": 0.31000000000001365
+          }
+        }
+      },
+      "headsets": {
+        "duration_seconds": 1139.765375,
+        "runtime_seconds": 8.819129100000282,
+        "turns": 1755,
+        "words": 1728,
+        "words_with_primary": 1672,
+        "words_with_overlap": 44,
+        "collar_0": {
+          "all": {
+            "reference_speaker_s": 751.5549999999996,
+            "miss_s": 370.99500000000216,
+            "false_alarm_s": 0.020000000000038654,
+            "confusion_s": 0.0,
+            "scored_wall_s": 1139.765375,
+            "der": 0.4936631384263326
+          },
+          "overlap": {
+            "reference_speaker_s": 82.0129999999996,
+            "miss_s": 57.26799999999956,
+            "false_alarm_s": 0.0,
+            "confusion_s": 0.0,
+            "scored_wall_s": 40.05999999999984,
+            "der": 0.6982795410483685
+          },
+          "other": {
+            "reference_speaker_s": 669.542,
+            "miss_s": 313.7270000000026,
+            "false_alarm_s": 0.020000000000038654,
+            "confusion_s": 0.0,
+            "scored_wall_s": 1099.7053750000002,
+            "der": 0.4685994306555864
+          }
+        },
+        "collar_0.25": {
+          "all": {
+            "reference_speaker_s": 646.9320000000004,
+            "miss_s": 292.0810000000024,
+            "false_alarm_s": 0.020000000000038654,
+            "confusion_s": 0.0,
+            "scored_wall_s": 1022.9113750000002,
+            "der": 0.45151731557567454
+          },
+          "overlap": {
+            "reference_speaker_s": 37.889000000000145,
+            "miss_s": 24.098000000000265,
+            "false_alarm_s": 0.0,
+            "confusion_s": 0.0,
+            "scored_wall_s": 18.440000000000065,
+            "der": 0.6360157301591537
+          },
+          "other": {
+            "reference_speaker_s": 609.0430000000001,
+            "miss_s": 267.9830000000021,
+            "false_alarm_s": 0.020000000000038654,
+            "confusion_s": 0.0,
+            "scored_wall_s": 1004.4713750000002,
+            "der": 0.4400395374382467
+          }
+        },
+        "word_alignment": {
+          "reference_tokens": 2063,
+          "equal_tokens": 1359,
+          "wrong_primary": 10,
+          "unassigned_primary": 37,
+          "correct_primary": 1312,
+          "start_absolute_error": {
+            "median_s": 0.09000000000003183,
+            "p90_s": 0.22000000000002728
+          },
+          "end_absolute_error": {
+            "median_s": 0.09000000000003183,
+            "p90_s": 0.31000000000001365
+          }
+        }
+      }
+    }
+  },
+  "pooled": {
+    "one_speaker": {
+      "collar_0": {
+        "all": {
+          "reference_speaker_s": 1770.0079999999982,
+          "miss_s": 592.9940000000003,
+          "false_alarm_s": 46.37799999999996,
+          "confusion_s": 540.741,
+          "scored_wall_s": 2412.4053750000003,
+          "der": 0.6667274950169725
+        },
+        "overlap": {
+          "reference_speaker_s": 382.83299999999906,
+          "miss_s": 232.7649999999989,
+          "false_alarm_s": 0.0,
+          "confusion_s": 18.641000000000176,
+          "scored_wall_s": 183.39299999999974,
+          "der": 0.6566988739215264
+        },
+        "other": {
+          "reference_speaker_s": 1387.1749999999993,
+          "miss_s": 360.2290000000013,
+          "false_alarm_s": 46.37799999999996,
+          "confusion_s": 522.0999999999997,
+          "scored_wall_s": 2229.0123750000002,
+          "der": 0.6694951970731893
+        }
+      },
+      "collar_0.25": {
+        "all": {
+          "reference_speaker_s": 1398.4579999999996,
+          "miss_s": 390.9620000000008,
+          "false_alarm_s": 42.677999999999756,
+          "confusion_s": 483.76600000000053,
+          "scored_wall_s": 2066.9543750000007,
+          "der": 0.6560125509668516
+        },
+        "overlap": {
+          "reference_speaker_s": 180.57400000000013,
+          "miss_s": 105.88600000000001,
+          "false_alarm_s": 0.0,
+          "confusion_s": 9.315000000000296,
+          "scored_wall_s": 87.73300000000017,
+          "der": 0.6379711364869817
+        },
+        "other": {
+          "reference_speaker_s": 1217.8839999999996,
+          "miss_s": 285.07600000000076,
+          "false_alarm_s": 42.677999999999756,
+          "confusion_s": 474.45100000000025,
+          "scored_wall_s": 1979.2213750000005,
+          "der": 0.6586875268909035
+        }
+      }
+    },
+    "mono": {
+      "collar_0": {
+        "all": {
+          "reference_speaker_s": 1770.0079999999982,
+          "miss_s": 592.9940000000003,
+          "false_alarm_s": 46.37799999999996,
+          "confusion_s": 81.04399999999946,
+          "scored_wall_s": 2412.4053750000003,
+          "der": 0.40701284965943674
+        },
+        "overlap": {
+          "reference_speaker_s": 382.83299999999906,
+          "miss_s": 232.7649999999989,
+          "false_alarm_s": 0.0,
+          "confusion_s": 7.926000000000208,
+          "scored_wall_s": 183.39299999999974,
+          "der": 0.6287101686636202
+        },
+        "other": {
+          "reference_speaker_s": 1387.1749999999993,
+          "miss_s": 360.2290000000013,
+          "false_alarm_s": 46.37799999999996,
+          "confusion_s": 73.11799999999926,
+          "scored_wall_s": 2229.0123750000002,
+          "der": 0.34582875268080865
+        }
+      },
+      "collar_0.25": {
+        "all": {
+          "reference_speaker_s": 1398.4579999999996,
+          "miss_s": 390.9620000000008,
+          "false_alarm_s": 42.677999999999756,
+          "confusion_s": 59.56199999999992,
+          "scored_wall_s": 2066.9543750000007,
+          "der": 0.3526755898282255
+        },
+        "overlap": {
+          "reference_speaker_s": 180.57400000000013,
+          "miss_s": 105.88600000000001,
+          "false_alarm_s": 0.0,
+          "confusion_s": 3.079000000000036,
+          "scored_wall_s": 87.73300000000017,
+          "der": 0.6034368181465769
+        },
+        "other": {
+          "reference_speaker_s": 1217.8839999999996,
+          "miss_s": 285.07600000000076,
+          "false_alarm_s": 42.677999999999756,
+          "confusion_s": 56.48299999999988,
+          "scored_wall_s": 1979.2213750000005,
+          "der": 0.3154955644379929
+        }
+      }
+    },
+    "headsets": {
+      "collar_0": {
+        "all": {
+          "reference_speaker_s": 1770.0079999999982,
+          "miss_s": 922.1039999999978,
+          "false_alarm_s": 15.115999999999467,
+          "confusion_s": 0.2209999999999468,
+          "scored_wall_s": 2412.4053750000003,
+          "der": 0.5296252898291974
+        },
+        "overlap": {
+          "reference_speaker_s": 382.83299999999906,
+          "miss_s": 260.2589999999984,
+          "false_alarm_s": 0.0,
+          "confusion_s": 0.013000000000033651,
+          "scored_wall_s": 183.39299999999974,
+          "der": 0.6798577970028683
+        },
+        "other": {
+          "reference_speaker_s": 1387.1749999999993,
+          "miss_s": 661.8449999999993,
+          "false_alarm_s": 15.115999999999467,
+          "confusion_s": 0.20799999999991314,
+          "scored_wall_s": 2229.0123750000002,
+          "der": 0.48816407446789273
+        }
+      },
+      "collar_0.25": {
+        "all": {
+          "reference_speaker_s": 1398.4579999999996,
+          "miss_s": 661.6249999999991,
+          "false_alarm_s": 15.09999999999939,
+          "confusion_s": 0.13999999999987267,
+          "scored_wall_s": 2066.9543750000007,
+          "der": 0.4840081003505279
+        },
+        "overlap": {
+          "reference_speaker_s": 180.57400000000013,
+          "miss_s": 112.9589999999998,
+          "false_alarm_s": 0.0,
+          "confusion_s": 0.0,
+          "scored_wall_s": 87.73300000000017,
+          "der": 0.6255551740560641
+        },
+        "other": {
+          "reference_speaker_s": 1217.8839999999996,
+          "miss_s": 548.6659999999993,
+          "false_alarm_s": 15.09999999999939,
+          "confusion_s": 0.13999999999987267,
+          "scored_wall_s": 1979.2213750000005,
+          "der": 0.46302110874270347
+        }
+      }
+    }
+  }
+}

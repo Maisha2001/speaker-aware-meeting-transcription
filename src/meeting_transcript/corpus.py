@@ -36,8 +36,8 @@ def validate(path, digest):
         raise ValueError(f"SHA-256 mismatch for {path.name}")
 
 
-def prepare(directory, *, download):
-    for name, url, digest in sources():
+def prepare(directory, *, download, artifacts=None):
+    for name, url, digest in (sources() if artifacts is None else artifacts):
         path = Path(directory) / name
         if path.exists() or not download:
             validate(path, digest)

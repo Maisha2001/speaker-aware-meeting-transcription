@@ -22,8 +22,36 @@ The development set is ES2002a and ES2003a. The model receives the mixed audio a
 
 The [recorded CPU run](results/asr-development.json) covered 40.21 minutes and 4,696 reference words. Pooled WER was **39.08%** (679 substitutions, 966 deletions, 190 insertions). Per-meeting WER was 41.36% and 36.16%. Decoding took 41.60 seconds after loading the model. These figures describe the two English development meetings. Other languages, microphones and recording environments require separate evaluation.
 
+## Speaker attribution
+
+For a mixed recording, supply the number of participants. WeSpeaker embeds up to two seconds of speech around each one-second interval detected by Silero VAD. Average-linkage clustering uses cosine distance to group intervals across the meeting. Labels such as S1 are local to that recording. This mode assigns at most one speaker at a time and uses quadratic clustering memory in the number of intervals.
+
+With separate, synchronized headset tracks, the second mode combines per-track speech detection with 20 ms energy measurements. It keeps tracks above −52 dBFS and within 12 dB of the loudest track. Several microphones can be active at once. The word timeline retains all intersecting labels, marks simultaneous speech and leaves the primary label blank in silence or a duration tie. Crosstalk, unequal gain and short interruptions can cause errors. Recordings must share the same time origin.
+
+```sh
+meeting-speakers prepare data
+meeting-speakers attribute data/ES2002a.Mix-Headset.wav runs/development/ES2002a.json runs/speakers.json --model data/voxceleb_resnet34_LM.onnx --speakers 4
+meeting-speakers evaluate data runs/development runs/speaker-evaluation
+```
+
+To attribute a custom transcript using separate microphones, replace the model arguments with `--headsets mic1.wav mic2.wav`. Supply one track per participant and a transcript produced from the corresponding mixed recording.
+
+### Development results
+
+| Input and method | Speaker error, no collar | Speaker error, ±0.25 s | During overlap, ±0.25 s |
+| --- | ---: | ---: | ---: |
+| Mix, one speaker for all detected speech | 66.67% | 65.60% | 63.80% |
+| Mix, clustered embeddings, four known speakers | 40.70% | 35.27% | 60.34% |
+| Four headsets, independent activity | 52.96% | 48.40% | 62.56% |
+
+Diarization error rate (DER) adds missed, false-alarm and confused speaker time and divides by reference speaker time. The benchmark scores the full recording against the AMI manual segment boundaries. It merges touching turns by participant, omits the specified margin on either side of each reference boundary and counts each simultaneous speaker separately. Anonymous labels are matched to references once per recording and collar, using maximum total agreement. The overlap slice retains that same mapping. Rates pool speaker time across both meetings. The headset system has access to four separate inputs. [Full development measurements](results/diarization-development.json)
+
+Of 4,696 reference tokens, 3,051 matched a decoded word in the edit alignment. On those matches the mono system assigned 2,816 correct speakers, 202 incorrect speakers and left 33 unassigned. Across the two meetings the median absolute word-start error was 90 ms in each, with 90th percentiles of 240 and 220 ms. These timing and word-attribution numbers exclude lexical errors. The full WER and DER include missed speech.
+
 ## Sources
 
 The [AMI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/download/) from the AMI Consortium provides the audio and manual annotations v1.6.2 under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This implementation windows the recordings and normalizes and merges participant word labels for scoring. The repository distributes aggregate metrics. The preparation command downloads the licensed inputs from their publishers and verifies their SHA-256 digests.
 
 The multilingual [Whisper Tiny conversion](https://huggingface.co/Systran/faster-whisper-tiny/tree/d90ca5fe260221311c53c58e660288d3deb8d356) by SYSTRAN uses OpenAI Whisper weights under MIT. Decoding uses faster-whisper with CPU int8, four threads and greedy decoding. The probability attached to a word is an uncalibrated decoder score.
+
+The [WeSpeaker ResNet34-LM model](https://huggingface.co/Wespeaker/wespeaker-voxceleb-resnet34-LM/tree/f0c48c298fd835726c27956a5d617bad7115627e) by the WeSpeaker team provides VoxCeleb-trained embeddings under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This application runs the original ONNX weights locally with 80-bin mean-centered filterbanks. Speech detection uses the Silero model included in faster-whisper 1.2.1.
