@@ -18,6 +18,7 @@ from starlette.websockets import WebSocketDisconnect
 
 from .audio import RATE
 from .corpus import prepare
+from .editor import attach_editor
 from .job_store import Store, TERMINAL
 from .search_encoder import service_assets
 from .service_worker import Models, Worker
@@ -182,6 +183,7 @@ def create_app(root, models):
         except WebSocketDisconnect:
             return
 
+    attach_editor(app, store)
     return app
 
 

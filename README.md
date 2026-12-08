@@ -2,6 +2,12 @@
 
 Transcribe a meeting WAV locally with multilingual Whisper Tiny. The command returns word times and decoder probabilities as JSON. The development benchmark uses two complete English AMI meetings recorded with mixed headset microphones.
 
+## Try the editor
+
+[Download the playback and correction demo](https://github.com/Maisha2001/speaker-aware-meeting-transcription/releases/download/v1.0.0/minute-demo.zip). Extract it, run `python start_demo.py` and open the printed address. The offline sample uses two synthesized voices. Select a segment to seek, correct its wording or speaker, and export the reviewed transcript. The live service also accepts recordings and saves edits across restarts.
+
+On the final 10-minute English AMI meeting, word error was **33.76%** on clean speech and **65.24%** with 10 dB white noise. Speaker diarization error during overlapping speech was **68.72%** on the clean mix with a 0.25-second collar. [Setup, release evaluation and limitations](docs/release.md)
+
 ## Run locally
 
 Use Python 3.12 in a virtual environment. From the repository root:

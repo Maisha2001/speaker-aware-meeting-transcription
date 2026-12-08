@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "meeting-transcript"
-version = "0.1.0"
+version = "1.0.0"
 description = "Local transcription and evaluation on licensed meeting audio"
 requires-python = ">=3.11,<3.14"
 dependencies = ["faster-whisper==1.2.1", "ctranslate2==4.9.2", "numpy==2.2.6", "jiwer==4.0.0",
@@ -30,4 +30,4 @@ where = ["src"]
 testpaths = ["tests"]
 
 [tool.setuptools.package-data]
-meeting_transcript = ["adaptation_sources.json"]
+meeting_transcript = ["adaptation_sources.json", "web/*.html", "web/assets/*.css", "web/assets/*.js"]

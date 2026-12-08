@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light"><title>Minute — Meeting transcript</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="./assets/editor.css"><script type="module" src="./assets/editor.js"></script></head>
+<body><header class="mast"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Minute</div><span class="mast-sub">Meeting transcription</span>
+<button id="export" class="header-button" disabled>Export transcript ↓</button></header>
+<main><section class="intro"><div><div class="section-label">Transcript editor</div><h1 id="title">Meeting workspace</h1>
+<p id="description">Open a recording to review its transcript.</p></div><button id="open-upload" hidden>New recording</button></section>
+<dialog id="upload-dialog"><form id="upload"><h2>Transcribe a recording</h2><label>Recording <input type="file" id="file" accept=".wav,audio/wav" required></label><p>Mono 16 kHz, 16-bit PCM WAV, up to one hour.</p>
+<div class="pair"><label>Language code<input id="language" required value="en" maxlength="4"></label><label>Speakers<input id="speakers" type="number" required value="4" min="1" max="16"></label></div>
+<div class="actions"><button type="button" id="close-upload">Close</button><button class="primary">Transcribe</button></div><p id="upload-error" role="alert"></p></form></dialog>
+<section class="player" aria-label="Audio player"><div class="player-top"><span class="section-label">Recording</span><span id="clock">0:00 / 0:00</span></div>
+<div class="transport"><button id="play" disabled aria-label="Play recording">▶</button><div class="track"><div id="bars" aria-hidden="true"></div><input aria-label="Seek recording" id="seek" type="range" min="0" max="1" value="0" step="0.01" disabled></div>
+<label class="speed"><span class="sr">Playback speed</span><select id="speed"><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label></div>
+<audio id="audio" preload="metadata"></audio></section>
+<div class="workgrid"><section class="transcript"><div class="pane-title"><h2>Transcript</h2><span id="count"></span></div>
+<div class="find"><span aria-hidden="true">⌕</span><input id="search" type="search" aria-label="Search transcript" placeholder="Find words or speakers"></div>
+<div class="statusbar"><span role="status" id="status">Loading…</span><button id="job-action" hidden></button></div>
+<div id="segments" aria-label="Transcript segments"></div></section>
+<aside class="inspector"><div class="pane-title"><h2>Segment editor</h2></div><p id="hint">Select a transcript segment to edit its text or speaker.</p>
+<form id="edit" hidden><p id="interval" class="mono"></p><label>Speaker <input id="speaker" maxlength="80"></label>
+<label>Transcript <textarea id="text" rows="5" maxlength="4000" required></textarea></label><div class="actions"><button class="primary" id="save">Save edit</button><button type="button" id="restore">Restore original</button></div>
+<details><summary>Original transcript</summary><p id="original"></p></details></form>
+<p id="feedback" role="status"></p></aside></div>
+<footer><span>Minute / Local audio workspace</span><a id="credit" hidden href="https://github.com/espeak-ng/espeak-ng">Fictional dialogue · Voices by eSpeak NG</a></footer></main></body></html>
